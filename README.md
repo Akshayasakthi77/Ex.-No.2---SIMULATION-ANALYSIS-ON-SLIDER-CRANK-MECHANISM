@@ -3,8 +3,7 @@
 ## DATE: 01/12/2026
 
 ## AIM:
- To determine the velocity of the slider crank mechanism given, the input is crank (ω2), thereby to find swing angle of connecting rod and minimum bore diameter required for a given I/r ratio (crank and connecting rod) and find the angular velocity of coupler link (ω3)
- To observe and calculate acceleration of various parts of the slider crank mechanism based on different input link lengths and angular velocity.
+ To determine & simulate the displacement & velocity analysis for the given slider crank mechanism
 
 
 ## REQUIREMENTS:
